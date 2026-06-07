@@ -1,0 +1,30 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+.DS_Store
+*.log
+*.sqlite3
+*.db
+*.egg-info/
+*.cache
+*.pytest_cache/
+.gradio/
+coverage/
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints
+
+# Python virtual env
+venv/
+env/
+
+# Notebook output
+*.html
+*.pdf
+
+# System files
+Thumbs.db
